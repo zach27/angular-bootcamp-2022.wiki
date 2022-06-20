@@ -12,10 +12,10 @@ https://bootcamp.unclezach.org/api
 
 ## List heroes
 
-List all heroes, including the ID, name, and score (a rating to indicate how "heroic" they are).
+List all heroes, including the ID, name, and score (a rating to indicate how "heroic" they are). Supports an optional `search` query param for performing a LIKE search on hero name.
 
 ```
-GET /api/heroes
+GET /heroes
 ```
 
 Example response:
@@ -32,3 +32,27 @@ Example response:
         "name": "Magma"
     }
 ]
+```
+
+## Get Hero by ID
+
+Return a single hero by ID.
+
+```
+GET /heroes/{{heroId}}
+```
+
+Example endpoint:
+
+```
+GET /heroes/17
+```
+
+Example response:
+```json
+{
+    "id": 17,
+    "score": 10,
+    "name": "Dynama"
+}
+```
