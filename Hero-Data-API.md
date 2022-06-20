@@ -118,3 +118,10 @@ DELETE /heroes/17
 ```
 
 This endpoint takes no payload.
+
+# Variations
+
+To test how your Angular application handles failures and slow response times, you can swap out the `api` in `bootcamp.unclezach.org/api` with either of the following
+
+* `/slow-api`: Requests take a few seconds longer, with some measure of randomness.
+* `/unreliable-api`: Requests fail with probability of 25%, returning a 503 Service Unavailable response.
