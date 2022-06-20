@@ -1,8 +1,8 @@
 # Software
 
 - Node/NPM
-  * windows-nvm: https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-  * Direct download: https://nodejs.org/en/download/
+  * [windows-nvm](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows) (must uninstall existing versions of Node first)
+  * Direct NodeJS download: https://nodejs.org/en/download/
 - Terminal emulator (optional)
   * [Cmder](https://cmder.net/)
 - Git (optional, but recommended)
