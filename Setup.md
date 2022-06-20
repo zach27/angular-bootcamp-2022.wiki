@@ -14,3 +14,13 @@
   * [Webstorm](https://www.jetbrains.com/webstorm/)
 
 ## VSCode Extensions
+
+### Standard:
+- Angular Language Services (Angular.ng-template)
+- Prettier (esbenp.prettier-vscode) - Code formatter
+- ESLint (dbaeumer.vscode-eslint)
+- GitLens (eamodio.gitlens)
+
+### Power user:
+- Angular2-switcher (infinity1207.angular2-switcher) - Navigate between files using hotkeys
+- Angular Snippets (johnpapa.Angular2) - Quickly generate code blocks/constructs
