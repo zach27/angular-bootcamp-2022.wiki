@@ -16,11 +16,11 @@
 ## VSCode Extensions
 
 ### Standard:
-- Angular Language Services (Angular.ng-template)
-- Prettier (esbenp.prettier-vscode) - Code formatter
-- ESLint (dbaeumer.vscode-eslint)
-- GitLens (eamodio.gitlens)
+- [Angular Language Services](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template) (Angular.ng-template)
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) (esbenp.prettier-vscode) - Code formatter
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) (dbaeumer.vscode-eslint)
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) (eamodio.gitlens)
 
 ### Power user:
-- Angular2-switcher (infinity1207.angular2-switcher) - Navigate between files using hotkeys
-- Angular Snippets (johnpapa.Angular2) - Quickly generate code blocks/constructs
+- [Angular2-switcher](https://marketplace.visualstudio.com/items?itemName=infinity1207.angular2-switcher) (infinity1207.angular2-switcher) - Navigate between files using hotkeys
+- [Angular Snippets](https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2) (johnpapa.Angular2) - Quickly generate code blocks/constructs
