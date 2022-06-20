@@ -5,6 +5,7 @@
   * Direct NodeJS download: https://nodejs.org/en/download/
 - Terminal emulator (optional)
   * [Cmder](https://cmder.net/)
+  * (May use integrated terminal in editor)
 - Git (optional, but recommended)
   * (Included in Cmder full edition)
   * [Git for Windows](https://gitforwindows.org/)
