@@ -76,3 +76,28 @@ Example payload (all fields are required):
 }
 ```
 Score must be between 1 and 10, inclusive. Will return **409 Conflict** if the hero ID already exists.
+
+## Update Hero
+
+Updates an existing hero's name and (optionally) score.
+
+```
+PUT /heroes/{{heroId}}
+```
+
+Example endpoint:
+
+```
+PUT /heroes/17
+```
+
+Example payload:
+
+```json
+{
+    "name": "Jack the 2nd",
+    "score": 7
+}
+```
+
+Score must be between 1 and 10, inclusive. If `score` is omitted, it will remain unchanged.
