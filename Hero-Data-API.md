@@ -1,6 +1,6 @@
-Instead of using fake API, you can connect your Angular application to a real API hosted in AWS. This API is publicly accessible for testing purposes.
+Instead of using fake API, you can connect your Angular application to a real API hosted in AWS. This API is publicly accessible and meant for testing purposes only.
 
-:warning: **You must provide a `ClientID` header in all HTTP requests made to the API.** The ClientIDs acts as your personal token to give access to your own persistent data set, so choose a token other people won't guess.
+:warning: **You must provide a `ClientID` header in all HTTP requests made to the API.** The ClientIDs acts as your personal token to give access to your own persistent data set, so choose a token other people won't guess. You can also start over with the initial dataset by changing your ClientID.
 
 
 # Documentation
@@ -101,3 +101,20 @@ Example payload:
 ```
 
 Score must be between 1 and 10, inclusive. If `score` is omitted, it will remain unchanged.
+
+
+## Delete Hero
+
+Deletes a hero.
+
+```
+DELETE /heroes/{{heroId}}
+```
+
+Example endpoint:
+
+```
+DELETE /heroes/17
+```
+
+This endpoint takes no payload.
