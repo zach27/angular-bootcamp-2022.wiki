@@ -56,3 +56,23 @@ Example response:
     "name": "Dynama"
 }
 ```
+
+
+## Create Hero
+
+Create a new hero.
+
+```
+POST /heroes
+```
+
+Example payload (all fields are required):
+
+```json
+{
+    "id": 25,
+    "name": "Jack",
+    "score": 6
+}
+```
+Score must be between 1 and 10, inclusive. Will return **409 Conflict** if the hero ID already exists.
