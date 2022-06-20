@@ -2,11 +2,14 @@
 
 - Node/NPM
   * windows-nvm: https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-  * May need to run cmd window as administrator when installing/choosing the Node version to use ([see StackOverflow here](https://stackoverflow.com/a/52566499))
+  * Direct download: https://nodejs.org/en/download/
 - Terminal emulator (optional)
-  * Cmder
+  * [Cmder](https://cmder.net/)
 - Git (optional, but recommended)
-  * Included in Cmder full edition
-- Editor (VSCode recommended)
+  * (Included in Cmder full edition)
+  * [Git for Windows](https://gitforwindows.org/)
+- Editor
+  * [VSCode](https://code.visualstudio.com/) (recommended)
+  * [Webstorm](https://www.jetbrains.com/webstorm/)
 
 ## VSCode Extensions
