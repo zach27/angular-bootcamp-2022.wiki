@@ -69,16 +69,15 @@ Create a new hero.
 POST /heroes
 ```
 
-Example payload (all fields are required):
+Example payload:
 
 ```json
 {
-  "id": 25,
   "name": "Jack",
   "score": 6
 }
 ```
-Score must be between 1 and 10, inclusive. Will return **409 Conflict** if the hero ID already exists.
+Only name is required. Score is optional and defaults to 5; when provided, score must be between 1 and 10, inclusive. The API automatically chooses an ID for the new hero that's equal to the highest hero ID plus one.
 
 ## Update Hero
 
