@@ -18,7 +18,7 @@ List all heroes, including the ID, name, and score (a rating to indicate how "he
 GET /heroes
 ```
 
-Returns an object with a list of heroes (filtered by the search string, if provided) and the total number of heroes, *ignoring* the search filter.
+Returns an object with a list of heroes (filtered by the search string, if provided) and the total number of heroes. The `total` gives the total number of heroes and **ignores** the search filter.
 ```json
 {
   "heroes": [
