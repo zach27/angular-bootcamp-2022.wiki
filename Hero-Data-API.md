@@ -77,7 +77,20 @@ Example payload:
   "score": 6
 }
 ```
-Only name is required. Score is optional and defaults to 5; when provided, score must be between 1 and 10, inclusive. The API automatically chooses an ID for the new hero that's equal to the highest hero ID plus one.
+Only name is required. Score is optional and defaults to 5; when provided, score must be between 1 and 10, inclusive.
+
+The API automatically chooses an ID for the new hero that's equal to the highest hero ID plus one. Example response:
+
+```json
+{
+  "message": "Hero created",
+  "hero": {
+    "id": 23,
+    "name": "Jack",
+    "score": 6
+  }
+}
+```
 
 ## Update Hero
 
