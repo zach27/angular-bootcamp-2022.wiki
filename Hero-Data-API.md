@@ -18,20 +18,23 @@ List all heroes, including the ID, name, and score (a rating to indicate how "he
 GET /heroes
 ```
 
-Example response:
+Returns an object with a list of heroes (filtered by the search string, if provided) and the total number of heroes, *ignoring* the search filter.
 ```json
-[
+{
+  "heroes": [
     {
-        "id": 17,
-        "score": 10,
-        "name": "Dynama"
+      "id": 17,
+      "score": 10,
+      "name": "Dynama"
     },
     {
-        "id": 19,
-        "score": 6,
-        "name": "Magma"
+      "id": 19,
+      "score": 6,
+      "name": "Magma"
     }
-]
+  ],
+  "total": 2
+}
 ```
 
 ## Get Hero by ID
@@ -51,9 +54,9 @@ GET /heroes/17
 Example response:
 ```json
 {
-    "id": 17,
-    "score": 10,
-    "name": "Dynama"
+  "id": 17,
+  "score": 10,
+  "name": "Dynama"
 }
 ```
 
@@ -70,9 +73,9 @@ Example payload (all fields are required):
 
 ```json
 {
-    "id": 25,
-    "name": "Jack",
-    "score": 6
+  "id": 25,
+  "name": "Jack",
+  "score": 6
 }
 ```
 Score must be between 1 and 10, inclusive. Will return **409 Conflict** if the hero ID already exists.
@@ -95,8 +98,8 @@ Example payload:
 
 ```json
 {
-    "name": "Jack the 2nd",
-    "score": 7
+  "name": "Jack the 2nd",
+  "score": 7
 }
 ```
 
