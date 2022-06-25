@@ -10,6 +10,23 @@ Right now the HTTP calls may take a while to load or update data, and we can imp
 
 Download the [loading spinner](https://github.com/zach27/angular-bootcamp-2022/blob/main/resources/loading-spinner.png) from this repo and save it to your projects `src/assets/` folder. Then choose a request to show the loading spinner for and make the necessary code changes to show the image only while the request is loading.
 
+TIP: Use a CSS animation similar to the following to make the spinner icon rotate:
+
+```css
+@keyframes spinner {
+    to {
+        transform: rotate(1turn);
+    }
+}
+
+.spinner {
+    animation: spinner 0.8s steps(12) infinite;
+    width: 8rem;
+}
+```
+
+Ideally, put the loading spinner in its own component so you can easily reuse it.
+
 ## Handle API Failures Gracefully
 
 The Tour of Heroes tutorial does not build in much error handling if backend requests fail. The "messages" feature surfaces some errors, but it is a very primitive option, and user experience could be better.
