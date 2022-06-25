@@ -1,1 +1,5 @@
-Welcome to the angular-bootcamp-2022 wiki!
+Here are some resources we'll use during the Angular bootcamp:
+
+* [[Setup]]
+* [[Bonus Exercises]]
+* [[Helpful Resources]]
