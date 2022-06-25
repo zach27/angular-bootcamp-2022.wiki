@@ -12,6 +12,8 @@ Download the [loading spinner](https://github.com/zach27/angular-bootcamp-2022/b
 
 ## Add NgRx State Management
 
-## Configure Angular Universal for server-side rendering
+## Configure Angular Universal for Server-Side Rendering
+
+Large single-page applications can be slow on the initial load while downloading all the JavaScript and supporting assets. Server-side rendering can improve responsiveness by delivering an initial form of the application sooner. See tutorial and details here: [Server-side rendering (SSR) with Angular Universal](https://angular.io/guide/universal)
 
 ## Deploy App to AWS 
