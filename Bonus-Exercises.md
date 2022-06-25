@@ -6,9 +6,13 @@ The [Tour of Heroes](https://angular.io/tutorial/toh-pt6) uses a mock in-memory 
 
 ## Add Loading Spinner for Asynchronous Requests
 
-Right now the HTTP calls may take a while to load or update data, and we can improve the user experience by adding a loading spinner. To exaggerate the issue, I suggest using either your browser's dev tools to throttle your network speed, or use the "slow-api" backend from the [[Hero Data API]] to simulate slow speeds.
+Right now the HTTP calls may take a while to load or update data, and we can improve the user experience by adding a loading spinner. To exaggerate the issue, I suggest using either your browser's dev tools to throttle your network speed, or use the "/slow-api" backend from the [[Hero Data API]] to simulate slow speeds.
 
 Download the [loading spinner](https://github.com/zach27/angular-bootcamp-2022/blob/main/resources/loading-spinner.gif) from this repo and save it to your projects `src/assets/` folder. Then choose a request to show the loading spinner for and make the necessary code changes to show the image only while the request is loading.
+
+## Handle API Failures Gracefully
+
+The Tour of Heroes tutorial does not build in much error handling if backend requests fail. The "messages" feature surface some errors, but it is a very primitive option, and user experience could be better. Use the "/unreliable-api" backend from the [[Hero Data API]] and add better error handling on failure (e.g. show error message and option to retry from the UI, do not keep showing loading spinner, etc.).
 
 ## Add NgRx State Management
 
