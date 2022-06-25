@@ -1,6 +1,6 @@
 * [Angular Style Guide](https://angular.io/guide/styleguide) - Opinionated and brief best practices/conventions
 * RxJS/observables
-  - [rxjs.dev](https://rxjs.dev/guide/overview) - Good overview of RxJS and observables
+  - [rxjs.dev docs](https://rxjs.dev/guide/overview) - Good overview of RxJS and observables
   - [RxJS operator listing](https://rxjs.dev/api/operators) - Helpful visualizations with marble diagrams; technical details can be a little dense
   - [RxJS Operator Decision Tree](https://rxjs.dev/operator-decision-tree) - Wizard for identifying appropriate operator to use in a given scenario
 * [NgRx state management](https://ngrx.io/docs) (documentation can sometimes be lacking/too simplistic)
