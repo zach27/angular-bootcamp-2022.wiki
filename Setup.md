@@ -3,6 +3,9 @@
 - Node/NPM
   * [windows-nvm](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows) (must uninstall existing versions of Node first)
   * Direct NodeJS download: https://nodejs.org/en/download/
+- Angular CLI
+  * **Follow installation instructions here: [Install the Angular CLI
+](https://angular.io/guide/setup-local#install-the-angular-cli)**
 - Terminal emulator (optional)
   * [Cmder](https://cmder.net/)
   * (May use integrated terminal in editor)
