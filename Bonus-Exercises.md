@@ -1,1 +1,17 @@
-Hello
+Here are ideas for exercises you may work on after finishing the Tour of Heroes.
+
+# Hookup App to Real Data API 
+
+The [Tour of Heroes](https://angular.io/tutorial/toh-pt6) uses a mock in-memory data store. For something more exciting, let's use a real data API hosted in AWS. See documentation here: [[Hero Data API]]. We may work on this exercise as a group.
+
+# Add Loading Spinner for Asynchronous Requests
+
+Right now the HTTP calls may take a while to load or update data, and we can improve the user experience by adding a loading spinner. To exaggerate the issue, I suggest using either your browser's dev tools to throttle your network speed, or use the "slow-api" backend from the [[Hero Data API]] to simulate slow speeds.
+
+Download the [loading spinner](https://github.com/zach27/angular-bootcamp-2022/blob/main/resources/loading-spinner.gif) from this repo and save it to your projects `src/assets/` folder. Then choose a request 
+
+# Add NgRx State Management
+
+# Configure Angular Universal for server-side rendering
+
+# Deploy App to AWS 
