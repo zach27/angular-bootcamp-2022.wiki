@@ -14,7 +14,7 @@ Download the [loading spinner](https://github.com/zach27/angular-bootcamp-2022/b
 
 The Tour of Heroes tutorial does not build in much error handling if backend requests fail. The "messages" feature surfaces some errors, but it is a very primitive option, and user experience could be better.
 
-Use the `/unreliable-api` backend from the [[Hero Data API]] and add better error handling on failure (e.g. show error message and option to retry from the UI, do not keep showing loading spinner, etc.). This may involve moving some of the error handling logic from the `HeroService` and into the component(s). This will clutter up the components, but there are solutions for keeping components simple (e.g. [NgRx state management](#Add-NgRx-State-Management)).
+Use the `/unreliable-api` backend from the [[Hero Data API]] and add better error handling on failure (e.g. show error message and option to retry from the UI, do not keep showing loading spinner, etc.). This may involve moving some of the error handling logic from the `HeroService` and into the component(s). This will clutter up the components, but there are solutions for keeping components simple (e.g. [NgRx state management](#add-ngrx-state-management)).
 
 ## Add NgRx State Management
 
