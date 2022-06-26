@@ -1,4 +1,4 @@
-Here are ideas for exercises you may work on after finishing the Tour of Heroes.
+Here are ideas for exercises you may work on after finishing the basic [Tour of Heroes tutorial](https://angular.io/tutorial).
 
 ## Hookup App to Real Data API 
 
