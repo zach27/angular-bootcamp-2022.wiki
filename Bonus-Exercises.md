@@ -2,7 +2,7 @@ Here are ideas for exercises you may work on after finishing the basic [Tour of 
 
 ## Hookup App to Real Data API 
 
-The [Tour of Heroes](https://angular.io/tutorial/toh-pt6) uses a mock in-memory data store. For something more exciting, let's use a real data API hosted in AWS. See documentation here: [[Hero Data API]]. We may work on this exercise as a group.
+The Tour of Heroes uses a [mock in-memory data store](https://angular.io/tutorial/toh-pt6#simulate-a-data-server). For something more exciting, let's use a real data API hosted in AWS. See documentation here: [[Hero Data API]]. We may work on this exercise as a group.
 
 ## Add Loading Spinner for Asynchronous Requests
 
