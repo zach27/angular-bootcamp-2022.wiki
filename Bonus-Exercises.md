@@ -35,6 +35,12 @@ Use the `/unreliable-api` backend from the [[Hero Data API]] and add better erro
 
 ## Add NgRx State Management
 
+NgRx presents a new way of thinking about your application's data than the basic Tour of Heroes. NgRx promotes a cleaner architecture by pushing more of the logic to parts of the NgRx framework instead of piling it all in the components. There may be more involved to this exercise than others, but try to iteratively migrate parts of your app (e.g. loading the hero list) to NgRx instead of everything at once.
+
+Introductory tutorial: https://ngrx.io/guide/store
+
+See installation steps here: https://ngrx.io/guide/store/install
+
 ## Configure Angular Universal for Server-Side Rendering
 
 Large single-page applications can be slow on the initial load while downloading all the JavaScript and supporting assets. Server-side rendering can improve responsiveness by delivering an initial form of the application sooner. See tutorial and details here: [Server-side rendering (SSR) with Angular Universal](https://angular.io/guide/universal)
