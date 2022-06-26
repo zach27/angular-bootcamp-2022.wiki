@@ -46,3 +46,5 @@ See installation steps here: https://ngrx.io/guide/store/install
 Large single-page applications can be slow on the initial load while downloading all the JavaScript and supporting assets. Server-side rendering can improve responsiveness by delivering an initial form of the application sooner. See tutorial and details here: [Server-side rendering (SSR) with Angular Universal](https://angular.io/guide/universal)
 
 ## Deploy App to AWS 
+
+So far we have been running our Angular application locally. Now, let's deploy it to the cloud so we can access it from anywhere in the world. There are plenty of articles on the web explaining how to deploy an Angular application to AWS or Azure. For example, here is one for deploying to AWS S3: https://techdirectarchive.com/2021/08/31/how-to-deploy-an-angular-app-to-aws-s3/. Follow one of these walk-throughs to deploy to your preferred cloud provider.
