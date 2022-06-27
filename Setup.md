@@ -21,8 +21,8 @@
 ### Standard:
 - [Angular Language Services](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template) (Angular.ng-template)
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) (esbenp.prettier-vscode) - Code formatter
-- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) (dbaeumer.vscode-eslint)
-- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) (eamodio.gitlens)
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) (dbaeumer.vscode-eslint) - Run static code analysis rules
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) (eamodio.gitlens) - Surface Git history at a glance
 
 ### Power user:
 - [Angular2-switcher](https://marketplace.visualstudio.com/items?itemName=infinity1207.angular2-switcher) (infinity1207.angular2-switcher) - Navigate between files using hotkeys
