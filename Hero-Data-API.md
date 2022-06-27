@@ -1,4 +1,4 @@
-Instead of using a fake API, you can connect your Angular application to a real API hosted in AWS. The API below is publicly accessible and meant for testing purposes only.
+Instead of using a fake API, you can connect your Angular application to a real API hosted in AWS. The API below is publicly accessible and is intended for educations purposes only.
 
 :warning: **You must provide a `ClientID` header in all HTTP requests made to the API.** The ClientID acts as your personal token to give access to your own persistent data set, so choose a token other people won't guess. You can choose a random number or a string. After playing around, you can also start over and revert to the initial dataset by choosing a new ClientID.
 
