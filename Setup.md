@@ -27,5 +27,6 @@
 
 ### Power user:
 - [TypeScript Importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter) (pmneo.tsimporter) - Autocompletion for TypeScript symbols in your project
+- [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense) (christian-kohler.path-intellisense) - Autocompletion for writing out filenames
 - [Angular2-switcher](https://marketplace.visualstudio.com/items?itemName=infinity1207.angular2-switcher) (infinity1207.angular2-switcher) - Navigate between files using hotkeys
 - [Angular Snippets](https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2) (johnpapa.Angular2) - Quickly generate code blocks/constructs
