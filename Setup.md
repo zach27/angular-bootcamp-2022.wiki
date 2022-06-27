@@ -23,7 +23,10 @@
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) (esbenp.prettier-vscode) - Code formatter
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) (dbaeumer.vscode-eslint) - Run static code analysis rules
 - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) (eamodio.gitlens) - Surface Git history at a glance
+- [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) (MS-vsliveshare.vsliveshare) - Live pair programming sessions with other developers remotely
 
 ### Power user:
+- [Angular Files](https://marketplace.visualstudio.com/items?itemName=alexiv.vscode-angular2-files) (alexiv.vscode-angular2-files) - Adds CLI scaffolding options to VSCode context menu
+- [TypeScript Importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter) (pmneo.tsimporter) - Autocompletion for TypeScript symbols in your project
 - [Angular2-switcher](https://marketplace.visualstudio.com/items?itemName=infinity1207.angular2-switcher) (infinity1207.angular2-switcher) - Navigate between files using hotkeys
 - [Angular Snippets](https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2) (johnpapa.Angular2) - Quickly generate code blocks/constructs
