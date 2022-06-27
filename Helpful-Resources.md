@@ -1,5 +1,5 @@
 * [Angular Style Guide](https://angular.io/guide/styleguide) - Opinionated and brief best practices/conventions
-* [Angular Blog (blog.angular.io)](https://blog.angular.io/)
+* [Angular Blog (blog.angular.io)](https://blog.angular.io/) - Angular news articles from the Angular team
 * RxJS/observables
   - [rxjs.dev docs](https://rxjs.dev/guide/overview) - Good overview of RxJS and observables
   - [RxJS operator listing](https://rxjs.dev/api/operators) - Helpful visualizations with marble diagrams; technical details can be a little dense
