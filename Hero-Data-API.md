@@ -115,7 +115,7 @@ Example payload:
 }
 ```
 
-Score must be between 1 and 10, inclusive. If `score` is omitted, it will remain unchanged.
+Score must be between 1 and 10, inclusive. If `score` is omitted, score will remain unchanged.
 
 
 ## Delete Hero
