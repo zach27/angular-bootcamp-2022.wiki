@@ -12,7 +12,7 @@ https://bootcamp.unclezach.org/api
 
 ## List heroes
 
-List all heroes, including the ID, name, and score (a rating to indicate how "heroic" they are). Supports an optional `search` query param for performing a LIKE search on hero name.
+List all heroes, including the ID, name, and score (a rating to indicate how "heroic" they are). Supports an optional `search` query param for performing a case-insensitive LIKE search on hero name.
 
 ```
 GET /heroes
