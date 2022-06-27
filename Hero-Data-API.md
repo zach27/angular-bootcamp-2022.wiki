@@ -5,7 +5,7 @@ Instead of using a fake API, you can connect your Angular application to a real 
 
 # Documentation
 
-API: 
+API base path: 
 ```
 https://bootcamp.unclezach.org/api
 ```
