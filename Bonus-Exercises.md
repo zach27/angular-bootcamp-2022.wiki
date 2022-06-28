@@ -10,7 +10,7 @@ Right now the HTTP calls may take a while to load or update data, and we can imp
 
 Download the [loading spinner](https://github.com/zach27/angular-bootcamp-2022/blob/main/loading-spinner.png) from this repo and save it to your projects `src/assets/` folder. Then in the dashboard component, show the loading spinner while waiting for the top heroes to load.
 
-TIP: Use a CSS animation similar to the following to make the spinner icon rotate. This animation takes 0.8 seconds to rotate the icon one full turn by 12ths each time (since there are 12 knobs to the icon).
+TIP: Use a CSS animation similar to the following to make the spinner icon rotate. This animation takes 0.8 seconds to rotate the icon one full turn by 12ths each time (since there are 12 knobs in the icon).
 
 ```css
 @keyframes spinner {
